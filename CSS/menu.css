@@ -1,0 +1,31 @@
+body{
+    background: linear-gradient(#8503fc, yellow);
+}
+a{
+    color: black;
+    text-decoration: none;
+    display: block;
+    font-family: cursive;
+
+}
+ul{
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+ul li{
+    width: 100%;
+    background-color: lightgreen;
+    padding: 10px 0;
+    border-radius: 5px;
+    margin-bottom: 10px;
+
+}
+ul li:hover{
+    background-color: #59d159;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-family: Arial ;
+}
